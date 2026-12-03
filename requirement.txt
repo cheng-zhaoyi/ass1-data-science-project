@@ -1,0 +1,10 @@
+# Analysis environment for this project
+# Python 3.12 was used. Install with:  pip install -r requirements.txt
+
+pandas==2.2.3
+numpy==1.26.4
+matplotlib==3.11.0
+seaborn>=0.13.0
+scikit-learn>=1.5.0
+# Optional, only needed to run the notebook interactively:
+jupyter>=1.0
